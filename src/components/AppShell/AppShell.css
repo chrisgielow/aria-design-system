@@ -1,0 +1,17 @@
+.aria-shell { width: 1066px; min-height: 800px; display: grid; grid-template-columns: 230px 1fr; grid-template-rows: auto 1fr auto auto; background: var(--aria-color-surface-canvas); border: 1px solid var(--aria-color-border-subtle); }
+.aria-shell__header { grid-column: 1 / -1; display: grid; grid-template-columns: 230px 1fr auto; grid-template-rows: auto auto; align-items: center; padding: 6px 8px 10px; background: linear-gradient(180deg, var(--aria-color-surface-header) 60%, var(--aria-color-surface-header-deep)); color: var(--aria-color-text-on-header); }
+.aria-shell__brand { font-style: italic; font-weight: var(--aria-font-weight-bold); font-size: 20px; padding-left: 8px; }
+.aria-shell__nav { grid-column: 3; display: flex; gap: var(--aria-space-gap); }
+.aria-shell__navbtn { background: transparent; color: var(--aria-color-text-on-header); border-color: rgb(255 255 255 / 0.45); min-height: 44px; }
+.aria-shell__navbtn:active:not(:disabled) { background: rgb(255 255 255 / 0.15); }
+.aria-shell__title { grid-column: 2 / -1; margin: 6px 0 0; font-size: var(--aria-font-size-title); }
+.aria-shell__sidebar { padding: 56px 8px 8px; display: grid; align-content: start; gap: var(--aria-space-gap); }
+.aria-shell__main { padding: 24px 8px 0 0; min-width: 0; }
+.aria-shell__actions { grid-column: 2; display: flex; justify-content: flex-end; gap: var(--aria-space-inline); padding: 12px 8px; }
+.aria-shell__footer { grid-column: 1 / -1; display: flex; justify-content: space-between; padding: 4px 8px; font-size: 14px; color: var(--aria-color-text-secondary); }
+.aria-patient__name { margin: 0; font-size: 15px; }
+.aria-patient__dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 4px 0 12px; font-size: 14px; }
+.aria-patient__dl dd { margin: 0; }
+.aria-patient__allergy { margin: 0 0 8px; font-size: 14px; }
+.aria-patient__allergy span { color: var(--aria-color-text-secondary); }
+.aria-shell__sidebar .aria-button { width: 100%; }

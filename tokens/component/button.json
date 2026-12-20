@@ -1,0 +1,132 @@
+{
+  "button": {
+    "$description": "Three touch tiers, named for the body part they fit. Choose the tier by how the control is reached and how costly a miss is, not by how much room there is.",
+    "fingertip": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-15}"
+      },
+      "width-s": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-15}"
+      },
+      "width-m": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-45}"
+      },
+      "width-l": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-60}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.fingertip}"
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.fingertip}"
+      },
+      "icon": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-8-65}"
+      }
+    },
+    "thumb": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-25}"
+      },
+      "width-s": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-25}"
+      },
+      "width-m": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-50}"
+      },
+      "width-l": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-75}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.thumb}"
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.thumb}"
+      },
+      "icon": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-17-3}"
+      }
+    },
+    "palm": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-45}"
+      },
+      "width-s": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-45}"
+      },
+      "width-m": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-90}"
+      },
+      "width-l": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-135}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.thumb}"
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": "{font.line-height.thumb}"
+      },
+      "icon": {
+        "$type": "dimension",
+        "$value": "{dimension.mm-34-6}"
+      }
+    },
+    "gradient": {
+      "$type": "gradient",
+      "normal": {
+        "$value": [
+          {
+            "color": "#FFFFFF",
+            "position": 0
+          },
+          {
+            "color": "{color.sea-salt}",
+            "position": 1
+          }
+        ],
+        "$description": "Aria spec: top 0% Sea Salt (white) to bottom 100% Sea Salt."
+      },
+      "pressed": {
+        "$value": [
+          {
+            "color": "#A3998E",
+            "position": 0
+          },
+          {
+            "color": "{color.sea-salt}",
+            "position": 0.3
+          },
+          {
+            "color": "{color.sea-salt}",
+            "position": 0.7
+          },
+          {
+            "color": "#E8E1DE",
+            "position": 1
+          }
+        ],
+        "$description": "Aria spec: inset shadow at top. The draft lists the bottom stop as 232 225 22, which reads as a typo; 232 225 222 is assumed."
+      }
+    }
+  }
+}

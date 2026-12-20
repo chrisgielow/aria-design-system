@@ -1,0 +1,33 @@
+{
+  "name": "@aria/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aria: a clinical touchscreen design system for medication dispensing, built for humans and AI agents.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node style-dictionary.config.js",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && storybook build -o storybook-static",
+    "typecheck": "tsc --noEmit",
+    "check:contrast": "node scripts/check-contrast.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/addon-mcp": "^11.0.7",
+    "@storybook/react-vite": "^11.0.7",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "storybook": "^11.0.7",
+    "style-dictionary": "^5.8.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

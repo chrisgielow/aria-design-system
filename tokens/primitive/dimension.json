@@ -1,0 +1,132 @@
+{
+  "dimension": {
+    "$description": "Aria is specified in millimeters because it targets a physical touchscreen. Values are stored in px at the CSS reference of 96 px per inch (1 mm = 3.78 px); the original mm value is kept in $extensions. On the device, scale by the panel's real pixel density.",
+    "$type": "dimension",
+    "mm-0-5": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 0.5
+      }
+    },
+    "mm-2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 2
+      }
+    },
+    "mm-4": {
+      "$value": {
+        "value": 15,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 4
+      }
+    },
+    "mm-8-65": {
+      "$value": {
+        "value": 33,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 8.65
+      }
+    },
+    "mm-15": {
+      "$value": {
+        "value": 57,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 15
+      }
+    },
+    "mm-17-3": {
+      "$value": {
+        "value": 65,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 17.3
+      }
+    },
+    "mm-25": {
+      "$value": {
+        "value": 94,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 25
+      }
+    },
+    "mm-34-6": {
+      "$value": {
+        "value": 131,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 34.6
+      }
+    },
+    "mm-45": {
+      "$value": {
+        "value": 170,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 45
+      }
+    },
+    "mm-50": {
+      "$value": {
+        "value": 189,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 50
+      }
+    },
+    "mm-60": {
+      "$value": {
+        "value": 227,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 60
+      }
+    },
+    "mm-75": {
+      "$value": {
+        "value": 283,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 75
+      }
+    },
+    "mm-90": {
+      "$value": {
+        "value": 340,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 90
+      }
+    },
+    "mm-135": {
+      "$value": {
+        "value": 510,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.aria.mm": 135
+      }
+    }
+  }
+}

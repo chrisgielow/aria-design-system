@@ -1,0 +1,118 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --aria-color-sea-salt: #efe9e5; /** CMF A. Warm off-white. Main control surface. Aria spec: 239 233 229. */
+  --aria-color-sandalwood: #661b0a; /** CMF B, Pantone 1817 U. Deep brownish red. Hardware secondary color; too saturated for large UI areas. */
+  --aria-color-sandalwood-muted: #655555; /** Header bar on shipped screens. A desaturated, screen-safe take on Sandalwood. */
+  --aria-color-sandalwood-deep: #443030; /** Bottom of the header gradient. */
+  --aria-color-atmospheric-blue: #add5f1; /** CMF C, Pantone 544 U. Aria spec: 173 213 241. Fill only: 1.6:1 on white, so never use it alone for text or an icon. */
+  --aria-color-atmospheric-blue-ink: #2e6a96; /** Added. Text, glyph and outline partner for Atmospheric Blue (5.8:1 on white). */
+  --aria-color-atmospheric-blue-deep: #1f4e73; /** Added. Text on an Atmospheric Blue fill (5.7:1). */
+  --aria-color-pear-green: #c4cd4a; /** CMF D, Pantone 390 C. 'Service and utility area' accent; in UI, the primary action. */
+  --aria-color-pear-green-ui: #bcc40f; /** Primary-action border as drawn on shipped screens. */
+  --aria-color-pear-green-ink: #6b7300; /** Added. Focus ring and action outline that meets 3:1 non-text contrast (4.9:1 on canvas). */
+  --aria-color-pear-green-tint: #e9edb5; /** Added. Light fill for the default (action) button state; label passes at 5.4:1. */
+  --aria-color-stone: #b6ab98; /** CMF E, Pantone 7530 C. Soft desaturated brown. Dialog header fill in the draft. */
+  --aria-color-stone-ink: #7a6c5b; /** Added. Darker Stone so white header text passes (5.1:1). Replaces Stone behind text. */
+  --aria-color-stone-line: #8c8072; /** Added. Control borders that meet 3:1 against white. */
+  --aria-color-sand: #d7cfc2; /** CMF F, Pantone 7529 C. Pale muted beige; dividers and quiet fills. */
+  --aria-color-warm-metallic: #b0a7a5; /** CMF H, Pantone 8021 U. Satin nickel. Hardware accent; in UI, scrollbars and small details. */
+  --aria-color-white-light: #ffffff; /** CMF I. 5000-6500 K work light. In UI: the white of panels that need attention, such as the medication list. */
+  --aria-color-canvas: #fafafa; /** Screen background on shipped screens. */
+  --aria-color-label-brown: #665c50; /** Aria spec label color, 102 92 80. 5.4:1 on Sea Salt. */
+  --aria-color-ink: #1f1b16; /** Primary text. Near-black with the warm undertone of the palette. */
+  --aria-color-ink-secondary: #595959; /** Secondary text. Darkened from the shipped #7F7F7F (4.0:1, failed AA) to 7.0:1 on white and 4.9:1 on a selected row. */
+  --aria-color-row-selected: #d0e0e4; /** Selected list row on shipped screens. */
+  --aria-color-disabled: #8e857b; /** Added. Disabled label (3.0:1). Disabled controls are exempt from WCAG contrast, but users at a med station still need to read them. */
+  --aria-color-alert-yellow: #ffc670; /** Aria spec: 255 198 112. Caution icon fill. */
+  --aria-color-alert-yellow-ink: #3d2e00; /** Added. Glyph on Alert Yellow (8.5:1). */
+  --aria-color-warning-red: #ab311b; /** Aria spec: 171 49 27. Alarm icon fill. 6.6:1 with white. */
+  --aria-dimension-mm-0-5: 2px;
+  --aria-dimension-mm-2: 8px;
+  --aria-dimension-mm-4: 15px;
+  --aria-dimension-mm-8-65: 33px;
+  --aria-dimension-mm-15: 57px;
+  --aria-dimension-mm-17-3: 65px;
+  --aria-dimension-mm-25: 94px;
+  --aria-dimension-mm-34-6: 131px;
+  --aria-dimension-mm-45: 170px;
+  --aria-dimension-mm-50: 189px;
+  --aria-dimension-mm-60: 227px;
+  --aria-dimension-mm-75: 283px;
+  --aria-dimension-mm-90: 340px;
+  --aria-dimension-mm-135: 510px;
+  --aria-motion-spinner-revolution: 4s; /** Activity indicator: one clockwise revolution per 4 s, in 45-degree steps. */
+  --aria-motion-indicator-max: 4s; /** Use the activity indicator alone when time is unknown or under 4 s. */
+  --aria-motion-dialog-escalate: 30s; /** After 30 s, switch to a dialog that shows elapsed time and Cancel. */
+  --aria-font-family-base: Verdana, Geneva, 'DejaVu Sans', sans-serif; /** Aria spec. Wide letterforms and open counters for reading doses at arm's length. */
+  --aria-font-size-fingertip: 14px; /** Fingertip (15 mm) controls. Spec: 14 pt / 16 pt leading. */
+  --aria-font-size-thumb: 18px; /** Thumb (25 mm) and Palm (45 mm) controls. Spec: 18 pt / 20 pt leading. */
+  --aria-font-size-body: 16px;
+  --aria-font-size-med-name: 22px; /** Medication name in lists, from shipped screens. */
+  --aria-font-size-title: 26px;
+  --aria-font-line-height-fingertip: 1.143; /** 16 / 14 */
+  --aria-font-line-height-thumb: 1.111; /** 20 / 18 */
+  --aria-font-line-height-body: 1.25;
+  --aria-font-weight-regular: 400;
+  --aria-font-weight-bold: 700;
+  --aria-border-width-focus: 3px;
+  --aria-button-fingertip-height: var(--aria-dimension-mm-15);
+  --aria-button-fingertip-width-s: var(--aria-dimension-mm-15);
+  --aria-button-fingertip-width-m: var(--aria-dimension-mm-45);
+  --aria-button-fingertip-width-l: var(--aria-dimension-mm-60);
+  --aria-button-fingertip-font-size: var(--aria-font-size-fingertip);
+  --aria-button-fingertip-line-height: var(--aria-font-line-height-fingertip);
+  --aria-button-fingertip-icon: var(--aria-dimension-mm-8-65);
+  --aria-button-thumb-height: var(--aria-dimension-mm-25);
+  --aria-button-thumb-width-s: var(--aria-dimension-mm-25);
+  --aria-button-thumb-width-m: var(--aria-dimension-mm-50);
+  --aria-button-thumb-width-l: var(--aria-dimension-mm-75);
+  --aria-button-thumb-font-size: var(--aria-font-size-thumb);
+  --aria-button-thumb-line-height: var(--aria-font-line-height-thumb);
+  --aria-button-thumb-icon: var(--aria-dimension-mm-17-3);
+  --aria-button-palm-height: var(--aria-dimension-mm-45);
+  --aria-button-palm-width-s: var(--aria-dimension-mm-45);
+  --aria-button-palm-width-m: var(--aria-dimension-mm-90);
+  --aria-button-palm-width-l: var(--aria-dimension-mm-135);
+  --aria-button-palm-font-size: var(--aria-font-size-thumb);
+  --aria-button-palm-line-height: var(--aria-font-line-height-thumb);
+  --aria-button-palm-icon: var(--aria-dimension-mm-34-6);
+  --aria-button-gradient-normal: linear-gradient(180deg, #FFFFFF 0%, var(--aria-color-sea-salt) 100%); /** Aria spec: top 0% Sea Salt (white) to bottom 100% Sea Salt. */
+  --aria-button-gradient-pressed: linear-gradient(180deg, #A3998E 0%, var(--aria-color-sea-salt) 30%, var(--aria-color-sea-salt) 70%, #E8E1DE 100%); /** Aria spec: inset shadow at top. The draft lists the bottom stop as 232 225 22, which reads as a typo; 232 225 222 is assumed. */
+  --aria-color-surface-canvas: var(--aria-color-canvas);
+  --aria-color-surface-panel: var(--aria-color-white-light); /** Panels holding medication data. CMF rule: medication areas stay clear, so no tints or textures here. */
+  --aria-color-surface-control: var(--aria-color-sea-salt);
+  --aria-color-surface-header: var(--aria-color-sandalwood-muted);
+  --aria-color-surface-header-deep: var(--aria-color-sandalwood-deep);
+  --aria-color-surface-dialog-header: var(--aria-color-stone-ink);
+  --aria-color-surface-row-selected: var(--aria-color-row-selected);
+  --aria-color-surface-multi-select: var(--aria-color-atmospheric-blue);
+  --aria-color-surface-action: var(--aria-color-pear-green-tint);
+  --aria-color-surface-action-pressed: var(--aria-color-pear-green);
+  --aria-color-text-primary: var(--aria-color-ink);
+  --aria-color-text-label: var(--aria-color-label-brown);
+  --aria-color-text-secondary: var(--aria-color-ink-secondary);
+  --aria-color-text-on-header: var(--aria-color-white-light);
+  --aria-color-text-on-multi-select: var(--aria-color-atmospheric-blue-deep);
+  --aria-color-text-disabled: var(--aria-color-disabled);
+  --aria-color-text-info: var(--aria-color-atmospheric-blue-ink);
+  --aria-color-text-alarm: var(--aria-color-warning-red);
+  --aria-color-border-control: var(--aria-color-stone-line);
+  --aria-color-border-subtle: var(--aria-color-sand);
+  --aria-color-border-required: var(--aria-color-atmospheric-blue-ink); /** Required fields are outlined in blue, per the Aria draft. */
+  --aria-color-border-action: var(--aria-color-pear-green-ui); /** Primary action border on shipped screens. Pair with the focus ring, not instead of it. */
+  --aria-color-border-focus: var(--aria-color-pear-green-ink);
+  --aria-color-status-info: var(--aria-color-atmospheric-blue); /** Low priority / information. Fill only; glyph uses status.info-ink. */
+  --aria-color-status-info-ink: var(--aria-color-atmospheric-blue-ink);
+  --aria-color-status-caution: var(--aria-color-alert-yellow); /** Medium priority. */
+  --aria-color-status-caution-ink: var(--aria-color-alert-yellow-ink);
+  --aria-color-status-alarm: var(--aria-color-warning-red); /** High priority. */
+  --aria-color-status-alarm-ink: var(--aria-color-white-light);
+  --aria-space-inset: var(--aria-dimension-mm-2); /** Aria spec: 2 mm vertical padding inside controls. */
+  --aria-space-inline: var(--aria-dimension-mm-4); /** Aria spec: 4 mm horizontal padding inside controls. */
+  --aria-space-gap: var(--aria-dimension-mm-2); /** Aria spec: 2 mm between adjacent buttons. */
+  --aria-radius-control: var(--aria-dimension-mm-2); /** Aria spec: 2 mm corner radius. */
+  --aria-border-width-control: var(--aria-dimension-mm-0-5); /** Aria spec: 0.5 mm outline. */
+}

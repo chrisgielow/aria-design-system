@@ -1,0 +1,110 @@
+{
+  "color": {
+    "$description": "Aria primitive colors. Brand values come from the Simplexity CMF 'Neutral Naturals' palette (hardware) and the Aria UI draft. *-ink variants are added so the palette passes WCAG 2.2 where the original fills cannot carry text or icons on their own.",
+    "$type": "color",
+    "sea-salt": {
+      "$value": "#EFE9E5",
+      "$description": "CMF A. Warm off-white. Main control surface. Aria spec: 239 233 229."
+    },
+    "sandalwood": {
+      "$value": "#661B0A",
+      "$description": "CMF B, Pantone 1817 U. Deep brownish red. Hardware secondary color; too saturated for large UI areas."
+    },
+    "sandalwood-muted": {
+      "$value": "#655555",
+      "$description": "Header bar on shipped screens. A desaturated, screen-safe take on Sandalwood."
+    },
+    "sandalwood-deep": {
+      "$value": "#443030",
+      "$description": "Bottom of the header gradient."
+    },
+    "atmospheric-blue": {
+      "$value": "#ADD5F1",
+      "$description": "CMF C, Pantone 544 U. Aria spec: 173 213 241. Fill only: 1.6:1 on white, so never use it alone for text or an icon."
+    },
+    "atmospheric-blue-ink": {
+      "$value": "#2E6A96",
+      "$description": "Added. Text, glyph and outline partner for Atmospheric Blue (5.8:1 on white)."
+    },
+    "atmospheric-blue-deep": {
+      "$value": "#1F4E73",
+      "$description": "Added. Text on an Atmospheric Blue fill (5.7:1)."
+    },
+    "pear-green": {
+      "$value": "#C4CD4A",
+      "$description": "CMF D, Pantone 390 C. 'Service and utility area' accent; in UI, the primary action."
+    },
+    "pear-green-ui": {
+      "$value": "#BCC40F",
+      "$description": "Primary-action border as drawn on shipped screens."
+    },
+    "pear-green-ink": {
+      "$value": "#6B7300",
+      "$description": "Added. Focus ring and action outline that meets 3:1 non-text contrast (4.9:1 on canvas)."
+    },
+    "pear-green-tint": {
+      "$value": "#E9EDB5",
+      "$description": "Added. Light fill for the default (action) button state; label passes at 5.4:1."
+    },
+    "stone": {
+      "$value": "#B6AB98",
+      "$description": "CMF E, Pantone 7530 C. Soft desaturated brown. Dialog header fill in the draft."
+    },
+    "stone-ink": {
+      "$value": "#7A6C5B",
+      "$description": "Added. Darker Stone so white header text passes (5.1:1). Replaces Stone behind text."
+    },
+    "stone-line": {
+      "$value": "#8C8072",
+      "$description": "Added. Control borders that meet 3:1 against white."
+    },
+    "sand": {
+      "$value": "#D7CFC2",
+      "$description": "CMF F, Pantone 7529 C. Pale muted beige; dividers and quiet fills."
+    },
+    "warm-metallic": {
+      "$value": "#B0A7A5",
+      "$description": "CMF H, Pantone 8021 U. Satin nickel. Hardware accent; in UI, scrollbars and small details."
+    },
+    "white-light": {
+      "$value": "#FFFFFF",
+      "$description": "CMF I. 5000-6500 K work light. In UI: the white of panels that need attention, such as the medication list."
+    },
+    "canvas": {
+      "$value": "#FAFAFA",
+      "$description": "Screen background on shipped screens."
+    },
+    "label-brown": {
+      "$value": "#665C50",
+      "$description": "Aria spec label color, 102 92 80. 5.4:1 on Sea Salt."
+    },
+    "ink": {
+      "$value": "#1F1B16",
+      "$description": "Primary text. Near-black with the warm undertone of the palette."
+    },
+    "ink-secondary": {
+      "$value": "#595959",
+      "$description": "Secondary text. Darkened from the shipped #7F7F7F (4.0:1, failed AA) to 7.0:1 on white and 4.9:1 on a selected row."
+    },
+    "row-selected": {
+      "$value": "#D0E0E4",
+      "$description": "Selected list row on shipped screens."
+    },
+    "disabled": {
+      "$value": "#8E857B",
+      "$description": "Added. Disabled label (3.0:1). Disabled controls are exempt from WCAG contrast, but users at a med station still need to read them."
+    },
+    "alert-yellow": {
+      "$value": "#FFC670",
+      "$description": "Aria spec: 255 198 112. Caution icon fill."
+    },
+    "alert-yellow-ink": {
+      "$value": "#3D2E00",
+      "$description": "Added. Glyph on Alert Yellow (8.5:1)."
+    },
+    "warning-red": {
+      "$value": "#AB311B",
+      "$description": "Aria spec: 171 49 27. Alarm icon fill. 6.6:1 with white."
+    }
+  }
+}

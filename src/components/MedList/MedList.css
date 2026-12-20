@@ -1,0 +1,10 @@
+.aria-medlist { list-style: none; margin: 0; padding: 0; background: var(--aria-color-surface-panel); }
+.aria-medlist__row { border-bottom: 1px solid var(--aria-color-border-subtle); }
+.aria-medlist__row.is-selected { background: var(--aria-color-surface-row-selected); box-shadow: inset 6px 0 0 var(--aria-color-text-info); }
+.aria-medlist__hit { display: block; padding: 10px var(--aria-space-inline) 12px; cursor: pointer; min-height: var(--aria-dimension-mm-25); }
+.aria-medlist__hit:has(:focus-visible) { outline: var(--aria-border-width-focus) solid var(--aria-color-border-focus); outline-offset: -3px; }
+.aria-medlist__name { display: block; font-size: var(--aria-font-size-med-name); color: var(--aria-color-text-primary); margin-bottom: 4px; }
+.aria-medlist__detail { display: grid; grid-template-columns: 1fr 1fr; gap: var(--aria-space-inline); font-size: var(--aria-font-size-body); color: var(--aria-color-text-secondary); }
+.aria-medlist__col { display: grid; align-content: start; gap: 2px; }
+.aria-medlist__kv { grid-template-columns: max-content 1fr; column-gap: 24px; }
+.aria-medlist__gap { margin-left: 24px; }

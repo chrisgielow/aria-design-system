@@ -1,0 +1,19 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Aria
+
+Aria is a design system for clinical touchscreens that dispense medication. It was designed for the CareFusion medication station family and rebuilt here as code that both people and AI coding agents can use.
+
+- **Tokens** follow the W3C Design Tokens Format (2025.10) in `tokens/`, built by Style Dictionary into CSS variables and TypeScript.
+- **Components** are React and TypeScript, documented here.
+- **Guidelines** in `guidelines/` explain each rule and why it exists.
+- **Agents** connect to this Storybook's MCP server at `/mcp` and follow `AGENTS.md`.
+
+## Principles
+
+1. **Sized for the hand, not the screen.** Touch targets are specified in millimeters, in three tiers: fingertip, thumb and palm.
+2. **Calm until it matters.** A low-saturation palette from the hardware CMF keeps the station quiet, so Pear Green (act), Alert Yellow (caution) and Warning Red (alarm) stand out.
+3. **Medication areas stay clear.** No decoration where a dose is shown.
+4. **Never color alone.** Every status has a shape and words.

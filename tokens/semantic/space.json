@@ -1,0 +1,17 @@
+{
+  "space": {
+    "$type": "dimension",
+    "inset": { "$value": "{dimension.mm-2}", "$description": "Aria spec: 2 mm vertical padding inside controls." },
+    "inline": { "$value": "{dimension.mm-4}", "$description": "Aria spec: 4 mm horizontal padding inside controls." },
+    "gap": { "$value": "{dimension.mm-2}", "$description": "Aria spec: 2 mm between adjacent buttons." }
+  },
+  "radius": {
+    "$type": "dimension",
+    "control": { "$value": "{dimension.mm-2}", "$description": "Aria spec: 2 mm corner radius." }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "control": { "$value": "{dimension.mm-0-5}", "$description": "Aria spec: 0.5 mm outline." },
+    "focus": { "$value": { "value": 3, "unit": "px" } }
+  }
+}

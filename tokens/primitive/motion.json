@@ -1,0 +1,8 @@
+{
+  "motion": {
+    "$type": "duration",
+    "spinner-revolution": { "$value": { "value": 4000, "unit": "ms" }, "$description": "Activity indicator: one clockwise revolution per 4 s, in 45-degree steps." },
+    "indicator-max": { "$value": { "value": 4000, "unit": "ms" }, "$description": "Use the activity indicator alone when time is unknown or under 4 s." },
+    "dialog-escalate": { "$value": { "value": 30000, "unit": "ms" }, "$description": "After 30 s, switch to a dialog that shows elapsed time and Cancel." }
+  }
+}

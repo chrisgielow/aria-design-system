@@ -1,0 +1,24 @@
+@import '../tokens/tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--aria-font-family-base);
+  font-size: var(--aria-font-size-body);
+  line-height: var(--aria-font-line-height-body);
+  color: var(--aria-color-text-primary);
+  background: var(--aria-color-surface-canvas);
+  /* Doses and IDs line up in columns. */
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: var(--aria-border-width-focus) solid var(--aria-color-border-focus);
+  outline-offset: 2px;
+}
+.aria-visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0s !important; transition: none !important; }
+}

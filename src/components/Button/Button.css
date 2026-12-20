@@ -1,0 +1,54 @@
+.aria-button {
+  --_h: var(--aria-button-thumb-height);
+  --_fs: var(--aria-button-thumb-font-size);
+  --_lh: var(--aria-button-thumb-line-height);
+  --_icon: calc(var(--aria-button-thumb-icon) * 0.5);
+  display: inline-flex; align-items: center; justify-content: space-between;
+  gap: var(--aria-space-gap);
+  min-height: var(--_h);
+  padding: var(--aria-space-inset) var(--aria-space-inline);
+  font: inherit; font-size: var(--_fs); line-height: var(--_lh); text-align: left;
+  color: var(--aria-color-text-label);
+  background: var(--aria-button-gradient-normal);
+  border: var(--aria-border-width-control) solid var(--aria-color-border-control);
+  border-radius: var(--aria-radius-control);
+  cursor: pointer; touch-action: manipulation;
+}
+.aria-button--fingertip { --_h: var(--aria-button-fingertip-height); --_fs: var(--aria-button-fingertip-font-size); --_lh: var(--aria-button-fingertip-line-height); --_icon: calc(var(--aria-button-fingertip-icon) * 0.6); }
+.aria-button--palm { --_h: var(--aria-button-palm-height); --_icon: var(--aria-button-thumb-icon); }
+
+.aria-button--fingertip.aria-button--size-s { width: var(--aria-button-fingertip-width-s); }
+.aria-button--fingertip.aria-button--size-m { width: var(--aria-button-fingertip-width-m); }
+.aria-button--fingertip.aria-button--size-l { width: var(--aria-button-fingertip-width-l); }
+.aria-button--thumb.aria-button--size-s { width: var(--aria-button-thumb-width-s); }
+.aria-button--thumb.aria-button--size-m { width: var(--aria-button-thumb-width-m); }
+.aria-button--thumb.aria-button--size-l { width: var(--aria-button-thumb-width-l); }
+.aria-button--palm.aria-button--size-s { width: var(--aria-button-palm-width-s); }
+.aria-button--palm.aria-button--size-m { width: var(--aria-button-palm-width-m); }
+.aria-button--palm.aria-button--size-l { width: var(--aria-button-palm-width-l); }
+.aria-button--size-s, .aria-button--icon-only { justify-content: center; padding-inline: var(--aria-space-inset); }
+
+/* Stacked labels: palm and thumb buttons with long labels align to the top-left. */
+.aria-button--palm, .aria-button--thumb.aria-button--size-m, .aria-button--thumb.aria-button--size-l { align-items: flex-start; }
+.aria-button--palm .aria-button__icon, .aria-button--thumb .aria-button__icon { align-self: flex-end; }
+.aria-button--icon-only .aria-button__icon { align-self: center; }
+
+.aria-button__icon { width: var(--_icon); height: var(--_icon); flex: none; }
+
+.aria-button:active:not(:disabled) { background: var(--aria-button-gradient-pressed); }
+.aria-button:focus-visible { outline: var(--aria-border-width-focus) solid var(--aria-color-border-focus); outline-offset: 2px; }
+
+.aria-button--alternate { background: var(--aria-color-surface-panel); border-color: var(--aria-color-border-subtle); }
+
+.aria-button--required { border-color: var(--aria-color-border-required); box-shadow: inset 0 0 0 1px var(--aria-color-border-required); }
+
+.aria-button--action {
+  background: var(--aria-color-surface-action);
+  border-color: var(--aria-color-border-focus);
+  box-shadow: inset 0 0 0 1px var(--aria-color-border-action);
+}
+.aria-button--action:active:not(:disabled) { background: var(--aria-color-surface-action-pressed); }
+
+.aria-button--selected { background: var(--aria-color-surface-multi-select); color: var(--aria-color-text-on-multi-select); border-color: var(--aria-color-text-info); }
+
+.aria-button:disabled { cursor: not-allowed; color: var(--aria-color-text-disabled); background: var(--aria-color-surface-panel); border-color: var(--aria-color-border-subtle); box-shadow: none; }

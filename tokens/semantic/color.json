@@ -1,0 +1,108 @@
+{
+  "color": {
+    "$type": "color",
+    "surface": {
+      "$description": "Semantic roles. Components and agents use these, never primitives.",
+      "canvas": {
+        "$value": "{color.canvas}"
+      },
+      "panel": {
+        "$value": "{color.white-light}",
+        "$description": "Panels holding medication data. CMF rule: medication areas stay clear, so no tints or textures here."
+      },
+      "control": {
+        "$value": "{color.sea-salt}"
+      },
+      "header": {
+        "$value": "{color.sandalwood-muted}"
+      },
+      "header-deep": {
+        "$value": "{color.sandalwood-deep}"
+      },
+      "dialog-header": {
+        "$value": "{color.stone-ink}"
+      },
+      "row-selected": {
+        "$value": "{color.row-selected}"
+      },
+      "multi-select": {
+        "$value": "{color.atmospheric-blue}"
+      },
+      "action": {
+        "$value": "{color.pear-green-tint}"
+      },
+      "action-pressed": {
+        "$value": "{color.pear-green}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.ink}"
+      },
+      "label": {
+        "$value": "{color.label-brown}"
+      },
+      "secondary": {
+        "$value": "{color.ink-secondary}"
+      },
+      "on-header": {
+        "$value": "{color.white-light}"
+      },
+      "on-multi-select": {
+        "$value": "{color.atmospheric-blue-deep}"
+      },
+      "disabled": {
+        "$value": "{color.disabled}"
+      },
+      "info": {
+        "$value": "{color.atmospheric-blue-ink}"
+      },
+      "alarm": {
+        "$value": "{color.warning-red}"
+      }
+    },
+    "border": {
+      "control": {
+        "$value": "{color.stone-line}"
+      },
+      "subtle": {
+        "$value": "{color.sand}"
+      },
+      "required": {
+        "$value": "{color.atmospheric-blue-ink}",
+        "$description": "Required fields are outlined in blue, per the Aria draft."
+      },
+      "action": {
+        "$value": "{color.pear-green-ui}",
+        "$description": "Primary action border on shipped screens. Pair with the focus ring, not instead of it."
+      },
+      "focus": {
+        "$value": "{color.pear-green-ink}"
+      }
+    },
+    "status": {
+      "$description": "Mapped to IEC 60601-1-8 alarm priorities: high = red, medium = yellow, low or information = cyan.",
+      "info": {
+        "$value": "{color.atmospheric-blue}",
+        "$description": "Low priority / information. Fill only; glyph uses status.info-ink."
+      },
+      "info-ink": {
+        "$value": "{color.atmospheric-blue-ink}"
+      },
+      "caution": {
+        "$value": "{color.alert-yellow}",
+        "$description": "Medium priority."
+      },
+      "caution-ink": {
+        "$value": "{color.alert-yellow-ink}"
+      },
+      "alarm": {
+        "$value": "{color.warning-red}",
+        "$description": "High priority."
+      },
+      "alarm-ink": {
+        "$value": "{color.white-light}"
+      }
+    }
+  }
+}

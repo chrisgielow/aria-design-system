@@ -1,0 +1,13 @@
+.aria-tabs__list { display: flex; gap: var(--aria-space-gap); padding-left: 0; }
+.aria-tabs__tab {
+  min-width: var(--aria-dimension-mm-60); min-height: var(--aria-dimension-mm-15);
+  padding: var(--aria-space-inset) var(--aria-space-inline); margin-bottom: -1px;
+  font: inherit; font-size: var(--aria-font-size-fingertip); font-weight: var(--aria-font-weight-bold); text-align: left;
+  color: var(--aria-color-text-label);
+  background: var(--aria-button-gradient-normal);
+  border: 1px solid var(--aria-color-border-subtle); border-bottom: none;
+  border-radius: var(--aria-radius-control) var(--aria-radius-control) 0 0; cursor: pointer;
+}
+.aria-tabs__tab[aria-selected='true'] { background: var(--aria-color-surface-panel); color: var(--aria-color-text-primary); border-color: var(--aria-color-border-control); position: relative; z-index: 1; }
+.aria-tabs__tab:disabled { color: var(--aria-color-text-disabled); cursor: not-allowed; }
+.aria-tabs__panel { background: var(--aria-color-surface-panel); border: 1px solid var(--aria-color-border-control); }
