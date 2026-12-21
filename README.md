@@ -17,6 +17,15 @@ Connect an agent to the design system:
 claude mcp add --transport http aria http://localhost:6006/mcp
 ```
 
+## Experiment with tokens
+
+1. Run `npm run storybook` and open **Playground**. Change colors, corner radius, button surface, touch-target heights and type. Every component restyles live, and the contrast panel turns red if a change breaks WCAG.
+2. Click **Export** to download `aria-tokens-export.json`.
+3. Move that file into the repo folder and run `npm run tokens:apply aria-tokens-export.json`. It writes your edits into the W3C token files, rebuilds, and re-checks contrast.
+4. Review and commit the changed `tokens/` files. Work on a branch if you're exploring.
+
+`npm run lint` keeps components on tokens: it fails on any hard-coded color, type size, radius or shadow, including ones written by visual editors or agents.
+
 ## Structure
 
 ```

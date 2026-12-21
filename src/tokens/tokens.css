@@ -29,6 +29,8 @@
   --aria-color-alert-yellow: #ffc670; /** Aria spec: 255 198 112. Caution icon fill. */
   --aria-color-alert-yellow-ink: #3d2e00; /** Added. Glyph on Alert Yellow (8.5:1). */
   --aria-color-warning-red: #ab311b; /** Aria spec: 171 49 27. Alarm icon fill. 6.6:1 with white. */
+  --aria-color-surface-on-header-pressed: rgba(255, 255, 255, 0.15); /** Pressed fill for controls on the header bar. */
+  --aria-color-border-on-header: rgba(255, 255, 255, 0.45); /** Outline of controls sitting on the header bar. */
   --aria-dimension-mm-0-5: 2px;
   --aria-dimension-mm-2: 8px;
   --aria-dimension-mm-4: 15px;
@@ -52,11 +54,15 @@
   --aria-font-size-body: 16px;
   --aria-font-size-med-name: 22px; /** Medication name in lists, from shipped screens. */
   --aria-font-size-title: 26px;
+  --aria-font-size-brand: 20px; /** Wordmark in the header. */
   --aria-font-line-height-fingertip: 1.143; /** 16 / 14 */
   --aria-font-line-height-thumb: 1.111; /** 20 / 18 */
   --aria-font-line-height-body: 1.25;
   --aria-font-weight-regular: 400;
   --aria-font-weight-bold: 700;
+  --aria-shadow-dialog: 0px 4px 16px 0px #0000001F; /** Dialogs and notifications float above the screen. */
+  --aria-radius-small: 3px; /** Fields and checkbox marks: smaller controls get a tighter corner. */
+  --aria-radius-pill: 999px; /** Progress bars. */
   --aria-border-width-focus: 3px;
   --aria-button-fingertip-height: var(--aria-dimension-mm-15);
   --aria-button-fingertip-width-s: var(--aria-dimension-mm-15);

@@ -1,7 +1,7 @@
 .aria-choice { display: inline-flex; align-items: center; gap: var(--aria-space-gap); min-height: var(--aria-dimension-mm-15); padding-inline: var(--aria-space-inset); color: var(--aria-color-text-label); font-size: var(--aria-font-size-fingertip); cursor: pointer; position: relative; }
 .aria-choice__input { position: absolute; opacity: 0; width: 100%; height: 100%; inset: 0; margin: 0; cursor: pointer; }
 .aria-choice__mark { width: 24px; height: 24px; flex: none; background: var(--aria-color-surface-panel); border: 2px solid var(--aria-color-border-control); display: grid; place-items: center; }
-.aria-choice--checkbox .aria-choice__mark { border-radius: 3px; }
+.aria-choice--checkbox .aria-choice__mark { border-radius: var(--aria-radius-small); }
 .aria-choice--radio .aria-choice__mark { border-radius: 50%; }
 .aria-choice__input:checked + .aria-choice__mark { border-color: var(--aria-color-text-label); }
 .aria-choice--checkbox .aria-choice__input:checked + .aria-choice__mark::after { content: ''; width: 7px; height: 13px; border: solid var(--aria-color-text-primary); border-width: 0 3px 3px 0; transform: translateY(-2px) rotate(45deg); }

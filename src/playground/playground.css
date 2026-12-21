@@ -1,0 +1,32 @@
+/* Playground chrome is deliberately plain and outside the Aria tokens, so it doesn't change while you edit them. */
+.pg { display: grid; grid-template-columns: 300px 1fr; height: 100vh; font-family: system-ui, sans-serif; font-size: 13px; color: #1a1a1a; background: #f4f4f4; }
+.pg__panel { overflow: auto; background: #fff; border-right: 1px solid #ddd; padding: 0 12px 24px; }
+.pg__bar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 12px 0; background: #fff; border-bottom: 1px solid #eee; }
+.pg__bar strong { flex: 1; }
+.pg__link { background: none; border: 0; color: #1a56a8; cursor: pointer; font: inherit; }
+.pg__export { font: inherit; font-weight: 600; padding: 6px 14px; border-radius: 6px; border: 0; background: #1a1a1a; color: #fff; cursor: pointer; }
+.pg__link:disabled, .pg__export:disabled { opacity: 0.4; cursor: default; }
+.pg__group { border: 0; padding: 0; margin: 16px 0 0; }
+.pg__group legend { font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: 11px; color: #555; margin-bottom: 4px; }
+.pg__ctl { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; padding: 5px 6px; border-radius: 6px; }
+.pg__ctl.is-edited { background: #fff6d6; }
+.pg__ctl label { display: grid; }
+.pg__ctl small { color: #6a6a6a; font-size: 11px; }
+.pg__color, .pg__range { display: inline-flex; align-items: center; gap: 6px; }
+.pg__color input { width: 32px; height: 26px; padding: 0; border: 1px solid #ccc; border-radius: 4px; background: none; cursor: pointer; }
+.pg__range input { width: 96px; }
+.pg__ctl code { font-size: 11px; min-width: 52px; color: #444; }
+.pg__ctl select { font: inherit; padding: 3px; }
+.pg__preview { overflow: auto; padding: 16px 24px 48px; background: var(--aria-color-surface-canvas); font-family: var(--aria-font-family-base); }
+.pg__h { font: 700 12px system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; color: #555; margin: 28px 0 10px; }
+.pg__row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; margin-bottom: 8px; }
+.pg__row--top { gap: 24px; }
+.pg__stack { display: grid; gap: 12px; }
+.pg__screen { zoom: 0.75; }
+.pg__contrast { font-family: system-ui, sans-serif; background: #eef8ef; border: 1px solid #b9dcbc; border-radius: 8px; padding: 10px 14px; }
+.pg__contrast.is-fail { background: #fdeceb; border-color: #e8b4af; }
+.pg__contrast h2 { font-size: 13px; margin: 0 0 6px; }
+.pg__contrast ul { list-style: none; margin: 0; padding: 0; columns: 3 220px; font-size: 12px; }
+.pg__contrast li { padding: 1px 0; color: #2d4a30; break-inside: avoid; }
+.pg__contrast li.is-fail { color: #9b1c12; font-weight: 600; }
+.pg__contrast small { color: #777; font-weight: 400; }

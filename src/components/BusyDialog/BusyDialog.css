@@ -1,12 +1,12 @@
 .aria-activity { display: inline-block; flex: none; border-radius: 50%; border: 4px solid var(--aria-color-status-info); border-top-color: var(--aria-color-status-info-ink); animation: aria-spin var(--aria-motion-spinner-revolution) steps(8) infinite; }
 @keyframes aria-spin { to { transform: rotate(360deg); } }
-.aria-busy { width: 300px; background: var(--aria-color-surface-panel); border: 1px solid var(--aria-color-border-subtle); border-radius: var(--aria-radius-control); overflow: hidden; box-shadow: 0 4px 16px rgb(0 0 0 / 0.12); }
+.aria-busy { width: 300px; background: var(--aria-color-surface-panel); border: 1px solid var(--aria-color-border-subtle); border-radius: var(--aria-radius-control); overflow: hidden; box-shadow: var(--aria-shadow-dialog); }
 .aria-busy__header { margin: 0; padding: 6px var(--aria-space-inline); font-size: var(--aria-font-size-fingertip); color: var(--aria-color-text-on-header); background: var(--aria-color-surface-dialog-header); }
 .aria-busy__body { padding: var(--aria-space-inline); }
 .aria-busy__row { display: flex; gap: var(--aria-space-inline); align-items: center; }
 .aria-busy__task { margin: 0; color: var(--aria-color-text-label); }
 .aria-busy__bar-row { display: flex; align-items: center; gap: var(--aria-space-gap); margin-top: 8px; }
-.aria-busy__bar { flex: 1; height: 8px; appearance: none; border: 0; background: var(--aria-color-sand); border-radius: 4px; overflow: hidden; }
+.aria-busy__bar { flex: 1; height: 8px; appearance: none; border: 0; background: var(--aria-color-sand); border-radius: var(--aria-radius-pill); overflow: hidden; }
 .aria-busy__bar::-webkit-progress-bar { background: var(--aria-color-sand); }
 .aria-busy__bar::-webkit-progress-value { background: var(--aria-color-status-info-ink); }
 .aria-busy__bar::-moz-progress-bar { background: var(--aria-color-status-info-ink); }

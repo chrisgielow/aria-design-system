@@ -9,7 +9,9 @@
     "storybook": "npm run tokens && storybook dev -p 6006",
     "build-storybook": "npm run tokens && storybook build -o storybook-static",
     "typecheck": "tsc --noEmit",
-    "check:contrast": "node scripts/check-contrast.js"
+    "check:contrast": "node scripts/check-contrast.js",
+    "lint": "stylelint \"src/**/*.css\" && node scripts/check-hardcoded.js",
+    "tokens:apply": "node scripts/apply-tokens.js"
   },
   "license": "MIT",
   "devDependencies": {
@@ -23,6 +25,7 @@
     "axe-core": "^4.14.1",
     "storybook": "^11.0.7",
     "style-dictionary": "^5.8.1",
+    "stylelint": "^18.2.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.4"
   },

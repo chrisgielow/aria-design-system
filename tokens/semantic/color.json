@@ -33,6 +33,10 @@
       },
       "action-pressed": {
         "$value": "{color.pear-green}"
+      },
+      "on-header-pressed": {
+        "$value": "#FFFFFF26",
+        "$description": "Pressed fill for controls on the header bar."
       }
     },
     "text": {
@@ -78,6 +82,10 @@
       },
       "focus": {
         "$value": "{color.pear-green-ink}"
+      },
+      "on-header": {
+        "$value": "#FFFFFF73",
+        "$description": "Outline of controls sitting on the header bar."
       }
     },
     "status": {

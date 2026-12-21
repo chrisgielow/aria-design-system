@@ -90,6 +90,8 @@ export const colorSurfaceRowSelected: string;
 export const colorSurfaceMultiSelect: string;
 export const colorSurfaceAction: string;
 export const colorSurfaceActionPressed: string;
+/** Pressed fill for controls on the header bar. */
+export const colorSurfaceOnHeaderPressed: string;
 export const colorTextPrimary: string;
 export const colorTextLabel: string;
 export const colorTextSecondary: string;
@@ -105,6 +107,8 @@ export const colorBorderRequired: string;
 /** Primary action border on shipped screens. Pair with the focus ring, not instead of it. */
 export const colorBorderAction: string;
 export const colorBorderFocus: string;
+/** Outline of controls sitting on the header bar. */
+export const colorBorderOnHeader: string;
 /** Low priority / information. Fill only; glyph uses status.info-ink. */
 export const colorStatusInfo: string;
 export const colorStatusInfoInk: string;
@@ -144,6 +148,8 @@ export const fontSizeBody: string;
 /** Medication name in lists, from shipped screens. */
 export const fontSizeMedName: string;
 export const fontSizeTitle: string;
+/** Wordmark in the header. */
+export const fontSizeBrand: string;
 /** 16 / 14 */
 export const fontLineHeightFingertip: number;
 /** 20 / 18 */
@@ -151,6 +157,14 @@ export const fontLineHeightThumb: number;
 export const fontLineHeightBody: number;
 export const fontWeightRegular: number;
 export const fontWeightBold: number;
+/** Dialogs and notifications float above the screen. */
+export const shadowDialog: {
+  color: string;
+  offsetX: { value: number; unit: string };
+  offsetY: { value: number; unit: string };
+  blur: { value: number; unit: string };
+  spread: { value: number; unit: string };
+};
 /** Aria spec: 2 mm vertical padding inside controls. */
 export const spaceInset: string;
 /** Aria spec: 4 mm horizontal padding inside controls. */
@@ -159,6 +173,10 @@ export const spaceInline: string;
 export const spaceGap: string;
 /** Aria spec: 2 mm corner radius. */
 export const radiusControl: string;
+/** Fields and checkbox marks: smaller controls get a tighter corner. */
+export const radiusSmall: string;
+/** Progress bars. */
+export const radiusPill: string;
 /** Aria spec: 0.5 mm outline. */
 export const borderWidthControl: string;
 export const borderWidthFocus: string;

@@ -1,0 +1,27 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "dialog": {
+      "$value": {
+        "color": "#0000001F",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Dialogs and notifications float above the screen."
+    }
+  }
+}

@@ -63,6 +63,7 @@ export const colorSurfaceRowSelected = "#d0e0e4";
 export const colorSurfaceMultiSelect = "#add5f1";
 export const colorSurfaceAction = "#e9edb5";
 export const colorSurfaceActionPressed = "#c4cd4a";
+export const colorSurfaceOnHeaderPressed = "rgba(255, 255, 255, 0.15)"; // Pressed fill for controls on the header bar.
 export const colorTextPrimary = "#1f1b16";
 export const colorTextLabel = "#665c50";
 export const colorTextSecondary = "#595959";
@@ -76,6 +77,7 @@ export const colorBorderSubtle = "#d7cfc2";
 export const colorBorderRequired = "#2e6a96"; // Required fields are outlined in blue, per the Aria draft.
 export const colorBorderAction = "#bcc40f"; // Primary action border on shipped screens. Pair with the focus ring, not instead of it.
 export const colorBorderFocus = "#6b7300";
+export const colorBorderOnHeader = "rgba(255, 255, 255, 0.45)"; // Outline of controls sitting on the header bar.
 export const colorStatusInfo = "#add5f1"; // Low priority / information. Fill only; glyph uses status.info-ink.
 export const colorStatusInfoInk = "#2e6a96";
 export const colorStatusCaution = "#ffc670"; // Medium priority.
@@ -110,14 +112,24 @@ export const fontSizeThumb = "18px"; // Thumb (25 mm) and Palm (45 mm) controls.
 export const fontSizeBody = "16px";
 export const fontSizeMedName = "22px"; // Medication name in lists, from shipped screens.
 export const fontSizeTitle = "26px";
+export const fontSizeBrand = "20px"; // Wordmark in the header.
 export const fontLineHeightFingertip = 1.143; // 16 / 14
 export const fontLineHeightThumb = 1.111; // 20 / 18
 export const fontLineHeightBody = 1.25;
 export const fontWeightRegular = 400;
 export const fontWeightBold = 700;
+export const shadowDialog = {
+  color: "#0000001F",
+  offsetX: { value: 0, unit: "px" },
+  offsetY: { value: 4, unit: "px" },
+  blur: { value: 16, unit: "px" },
+  spread: { value: 0, unit: "px" },
+}; // Dialogs and notifications float above the screen.
 export const spaceInset = "8px"; // Aria spec: 2 mm vertical padding inside controls.
 export const spaceInline = "15px"; // Aria spec: 4 mm horizontal padding inside controls.
 export const spaceGap = "8px"; // Aria spec: 2 mm between adjacent buttons.
 export const radiusControl = "8px"; // Aria spec: 2 mm corner radius.
+export const radiusSmall = "3px"; // Fields and checkbox marks: smaller controls get a tighter corner.
+export const radiusPill = "999px"; // Progress bars.
 export const borderWidthControl = "2px"; // Aria spec: 0.5 mm outline.
 export const borderWidthFocus = "3px";

@@ -2,26 +2,81 @@
   "font": {
     "family": {
       "$type": "fontFamily",
-      "base": { "$value": ["Verdana", "Geneva", "DejaVu Sans", "sans-serif"], "$description": "Aria spec. Wide letterforms and open counters for reading doses at arm's length." }
+      "base": {
+        "$value": [
+          "Verdana",
+          "Geneva",
+          "DejaVu Sans",
+          "sans-serif"
+        ],
+        "$description": "Aria spec. Wide letterforms and open counters for reading doses at arm's length."
+      }
     },
     "size": {
       "$type": "dimension",
-      "fingertip": { "$value": { "value": 14, "unit": "px" }, "$description": "Fingertip (15 mm) controls. Spec: 14 pt / 16 pt leading." },
-      "thumb": { "$value": { "value": 18, "unit": "px" }, "$description": "Thumb (25 mm) and Palm (45 mm) controls. Spec: 18 pt / 20 pt leading." },
-      "body": { "$value": { "value": 16, "unit": "px" } },
-      "med-name": { "$value": { "value": 22, "unit": "px" }, "$description": "Medication name in lists, from shipped screens." },
-      "title": { "$value": { "value": 26, "unit": "px" } }
+      "fingertip": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$description": "Fingertip (15 mm) controls. Spec: 14 pt / 16 pt leading."
+      },
+      "thumb": {
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$description": "Thumb (25 mm) and Palm (45 mm) controls. Spec: 18 pt / 20 pt leading."
+      },
+      "body": {
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        }
+      },
+      "med-name": {
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        },
+        "$description": "Medication name in lists, from shipped screens."
+      },
+      "title": {
+        "$value": {
+          "value": 26,
+          "unit": "px"
+        }
+      },
+      "brand": {
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "Wordmark in the header."
+      }
     },
     "line-height": {
       "$type": "number",
-      "fingertip": { "$value": 1.143, "$description": "16 / 14" },
-      "thumb": { "$value": 1.111, "$description": "20 / 18" },
-      "body": { "$value": 1.25 }
+      "fingertip": {
+        "$value": 1.143,
+        "$description": "16 / 14"
+      },
+      "thumb": {
+        "$value": 1.111,
+        "$description": "20 / 18"
+      },
+      "body": {
+        "$value": 1.25
+      }
     },
     "weight": {
       "$type": "fontWeight",
-      "regular": { "$value": 400 },
-      "bold": { "$value": 700 }
+      "regular": {
+        "$value": 400
+      },
+      "bold": {
+        "$value": 700
+      }
     }
   }
 }

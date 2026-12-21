@@ -6,7 +6,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 server = subprocess.Popen([sys.executable, '-m', 'http.server', '6007', '-d', str(root / 'storybook-static')], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
 axe = (root / 'node_modules/axe-core/axe.min.js').read_text()
-ids = [k for k, v in json.load(open(root / 'storybook-static/index.json'))['entries'].items() if v['type'] == 'story']
+ids = [k for k, v in json.load(open(root / 'storybook-static/index.json'))['entries'].items() if v['type'] == 'story' and not k.startswith('playground')]
 fails = 0
 try:
     with sync_playwright() as p:

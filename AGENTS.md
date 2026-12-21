@@ -10,6 +10,7 @@ Aria is a design system for clinical touchscreens that dispense medication. Mist
 
 ## Non-negotiables
 
+- Never write raw values (hex, rgb, px font sizes, radii, shadows) in component CSS or TSX. If a value you need has no token, add one in `tokens/` first.
 - Semantic tokens only (`--aria-color-text-*`, `--aria-color-surface-*`, `--aria-color-border-*`, `--aria-color-status-*`). Primitive color tokens are for the token files, not components.
 - Nothing tappable under 15 mm (`--aria-button-fingertip-height`). Workflow actions use the thumb tier or larger.
 - Exactly one `intent="action"` button per screen.
@@ -27,6 +28,7 @@ Aria is a design system for clinical touchscreens that dispense medication. Mist
 
 ```sh
 npm run typecheck
+npm run lint              # fails on hard-coded colors, type sizes, radii or shadows
 npm run check:contrast
 npm run build-storybook   # the a11y addon fails stories with violations
 ```

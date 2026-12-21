@@ -1,4 +1,4 @@
-.aria-notification { width: 360px; background: var(--aria-color-surface-panel); border: 1px solid var(--aria-color-border-subtle); border-radius: var(--aria-radius-control); overflow: hidden; box-shadow: 0 4px 16px rgb(0 0 0 / 0.12); }
+.aria-notification { width: 360px; background: var(--aria-color-surface-panel); border: 1px solid var(--aria-color-border-subtle); border-radius: var(--aria-radius-control); overflow: hidden; box-shadow: var(--aria-shadow-dialog); }
 .aria-notification__header { margin: 0; padding: 6px var(--aria-space-inline); font-size: var(--aria-font-size-fingertip); font-weight: var(--aria-font-weight-bold); color: var(--aria-color-text-on-header); background: var(--aria-color-surface-dialog-header); }
 .aria-notification--alarm .aria-notification__header { background: var(--aria-color-status-alarm); }
 .aria-notification__list { list-style: none; margin: 0; padding: var(--aria-space-inline); display: grid; gap: var(--aria-space-inline); max-height: 320px; overflow: auto; }
