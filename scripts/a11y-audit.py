@@ -10,7 +10,8 @@ ids = [k for k, v in json.load(open(root / 'storybook-static/index.json'))['entr
 fails = 0
 try:
     with sync_playwright() as p:
-        b = p.chromium.launch(executable_path='/usr/bin/google-chrome')
+        chrome = '/usr/bin/google-chrome'
+        b = p.chromium.launch(executable_path=chrome) if pathlib.Path(chrome).exists() else p.chromium.launch()
         pg = b.new_page(viewport={'width': 1280, 'height': 1000})
         for sid in ids:
             pg.goto(f'http://localhost:6007/iframe.html?id={sid}&viewMode=story', wait_until='networkidle')
